@@ -1,25 +1,35 @@
 // lib/models/base_dados.dart
 
 class BaseDeDadosVirtual {
-  // Atualizamos os dados iniciais de exemplo para incluir os horários exatos
   static List<Map<String, dynamic>> professores = [
     {
       "id": "p1", 
-      "nome": "Rauni Sergio Costa", 
-      "email": "rauni@aluno.cps.sp.gov.br", 
+      "nome": "Rauni Sergio Costa (Manhã/Noite)", 
+      "email": "rauni@escola.com", 
       "perfil": "professor",
-      "cargaHoraria": 40,
-      "horaEntrada": "07:00", // Novo formato
-      "horaSaida": "12:00"    // Novo formato
+      "cargaHoraria": 14.5, // Agora pode ter valores decimais (ex: 14h e 30m)
+      "disponibilidade": {
+        // NOVA ESTRUTURA: Agora é uma LISTA de horários [ {..}, {..} ]
+        "Seg": [
+          {"entrada": "07:00", "saida": "12:30"},
+          {"entrada": "18:30", "saida": "22:30"}
+        ],
+        "Ter": [
+          {"entrada": "07:30", "saida": "12:30"}
+        ]
+      }
     },
     {
       "id": "p2", 
-      "nome": "Mateus", 
-      "email": "mateus@aluno.cps.sp.gov.br", 
+      "nome": "Mateus Silva (Tarde)", 
+      "email": "mateus@escola.com", 
       "perfil": "professor",
-      "cargaHoraria": 20,
-      "horaEntrada": "19:00",
-      "horaSaida": "23:00"
+      "cargaHoraria": 4.5,
+      "disponibilidade": {
+        "Qua": [
+          {"entrada": "13:30", "saida": "18:00"}
+        ]
+      }
     },
   ];
 
@@ -31,6 +41,10 @@ class BaseDeDadosVirtual {
       "turno": "Manhã",
       "dataInicio": "02/02/2026",
       "dataTermino": "15/12/2026",
+      "horaInicio": "07:30",
+      "horaTermino": "12:30", // NOVA VARIÁVEL
+      "diasAula": ["Seg", "Ter", "Qua", "Qui", "Sex"], // NOVA VARIÁVEL
+      "pcpoImportado": false
     },
   ];
 
