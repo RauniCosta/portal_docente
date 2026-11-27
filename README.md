@@ -1,17 +1,42 @@
-# portal_docente
+# Portal Docente
 
-A new Flutter project.
+Aplicativo multiplataforma desenvolvido em **Flutter / Dart** para apoio à gestão docente, oferecendo cadastro (CRUD) e alocação estruturada de turmas, professores e escalas de aula.
 
-## Getting Started
+## Principais Funcionalidades
 
-This project is a starting point for a Flutter application.
+- Cadastro, edição e consulta de docentes e turmas (CRUD completo).
+- Alocação de professores por turma e controle de escalas.
+- Estrutura modular organizada em camadas (`models`, `controllers` e `views`).
+- Suporte multiplataforma (Android, Web e Desktop via Flutter).
 
-A few resources to get you started if this is your first Flutter project:
+## Estrutura do Projeto
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```text
+portal_docente/
+├── lib/
+│   ├── controllers/   # Lógica de controle e gerenciamento de estado
+│   ├── models/        # Entidades de domínio (turmas, docentes, alocações)
+│   ├── views/         # Telas e componentes de interface
+│   └── main.dart      # Ponto de entrada da aplicação
+├── test/              # Testes automatizados
+└── pubspec.yaml       # Dependências e metadados Flutter
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Pré-requisitos
+
+- **Flutter SDK** (3.x ou superior)
+- **Dart SDK** (incluído no Flutter)
+
+## Como Executar
+
+```bash
+# Instalar dependências
+flutter pub get
+
+# Executar em dispositivo conectado ou navegador
+flutter run
+
+# Rodar análise estática e testes
+flutter analyze
+flutter test
+```
